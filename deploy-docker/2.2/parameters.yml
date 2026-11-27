@@ -1,6 +1,8 @@
 parent_version: 
   - version_name: 2.6
-    version_number:  
+    version_number:
+  - version_name: 2.7
+    version_number:    
 no_build: False
 no_repo: False
 variables:
@@ -25,7 +27,7 @@ variables:
   - name: "git_image_name"
     type: env
     default: "GIT_IMAGE_NAME"
-  - name: "git_image_tags"
+  - name: "git_image_tag"
     type: env
     default: "GIT_IMAGE_TAG"
   - name: "deploy_group_id"
