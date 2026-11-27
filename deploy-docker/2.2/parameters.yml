@@ -25,7 +25,7 @@ variables:
   - name: "git_image_name"
     type: env
     default: "GIT_IMAGE_NAME"
-  - name: "git_image_tag"
+  - name: "git_image_tags"
     type: env
     default: "GIT_IMAGE_TAG"
   - name: "deploy_group_id"
