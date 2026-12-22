@@ -2,7 +2,7 @@
 # i.e. 'docker build --build-arg registry={...} .'
 ARG registry
 
-# Version of the parent Docker image (FROM...)
+# Version of the parent Docker image (FROM...) 
 # Used to build full version string : {parent_version}_{image_version}
 #
 # parent_version - version provided by the build command ('docker build --build-arg parent_version={...} .')
