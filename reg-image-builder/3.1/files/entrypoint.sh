@@ -216,7 +216,7 @@ main()
                 echo """{
     \"containerimage.config.digest\": \"${CONFIG_DIGEST}\",
     \"containerimage.digest\": \"${IMAGE_DIGEST}\",
-    \"image.name\": \"${TAG}\"
+    \"image.name\": \"${TAG}${TAG_LATEST:+,${TAG_LATEST}}\"
 }""" > $DOCKER_FILE_DIGEST
 
             cp $DOCKER_FILE_DIGEST ./${DOCKER_FILE_DIGEST_NAME}
